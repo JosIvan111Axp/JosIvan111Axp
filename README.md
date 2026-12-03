@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="./banner.png" alt="Banner José Iván Salazar Macías" width="100%" />
+</p>
+
 # Hola, soy José Iván Salazar Macías 👋
 
 Estudiante de tercer año de **Ingeniería en Ciencias de la Computación** en la **Escuela Superior Politécnica del Litoral (ESPOL)** en Guayaquil, Ecuador. Combino bases sólidas en desarrollo de software, arquitectura, bases de datos y algoritmos con **principios SOLID**, **metodologías ágiles (Scrum)**, liderazgo y trabajo en equipo.
@@ -7,19 +11,20 @@ Actualmente busco oportunidades de **pasantía o posición junior** en **desarro
 ---
 
 ## 📫 Contacto
+> *Haz clic en el cuadro de la plataforma que prefieras para redirigirte.*
 
 <p align="left">
-  <a href="mailto:josesala@espol.edu.ec" title="Enviar correo a josesala@espol.edu.ec">
-    <img src="https://img.shields.io/badge/Correo_ESPOL-josesala%40espol.edu.ec-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Correo ESPOL" />
+  <a href="mailto:joseivansalazarmacias@gmail.com" title="Correo personal — Haz clic para redirigirte">
+    <img src="https://img.shields.io/badge/Correo_Personal-Clic_para_redirigirte-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Correo Personal" />
   </a>
-  <a href="https://wa.me/5939991119689" target="_blank" title="Contactar por WhatsApp (+593 999 111 9689)">
-    <img src="https://img.shields.io/badge/WhatsApp-%2B593_999_111_9689-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp" />
+  <a href="mailto:josesala@espol.edu.ec" title="Correo institucional ESPOL (Microsoft) — Haz clic para redirigirte">
+    <img src="https://img.shields.io/badge/Correo_ESPOL-Clic_para_redirigirte-0078D4?style=for-the-badge&logo=microsoft&logoColor=white" alt="Correo ESPOL" />
   </a>
-  <a href="https://github.com/JosIvan111Axp" target="_blank" title="Perfil de GitHub">
-    <img src="https://img.shields.io/badge/GitHub-JosIvan111Axp-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  <a href="https://wa.me/593991119689" target="_blank" title="WhatsApp — Haz clic para redirigirte">
+    <img src="https://img.shields.io/badge/WhatsApp-Clic_para_redirigirte-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp" />
   </a>
-  <a href="https://www.google.com/maps/place/Guayaquil,+Ecuador" target="_blank" title="Ubicación: Guayaquil, Ecuador">
-    <img src="https://img.shields.io/badge/Ubicación-Guayaquil,_Ecuador-0A66C2?style=for-the-badge&logo=googlemaps&logoColor=white" alt="Ubicación" />
+  <a href="https://github.com/JosIvan111Axp" target="_blank" title="GitHub — Haz clic para redirigirte">
+    <img src="https://img.shields.io/badge/GitHub-Clic_para_redirigirte-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
   </a>
 </p>
 
