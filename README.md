@@ -31,80 +31,109 @@ Actualmente busco oportunidades de **pasantía o posición junior** en **desarro
 
 ## 🛠️ Habilidades y Herramientas
 
-### 💻 Lenguajes de Programación
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=py" width="48" height="48" alt="Python" title="Python — Nivel: Avanzado" />
-  <img src="https://skillicons.dev/icons?i=java" width="48" height="48" alt="Java" title="Java — Nivel: Avanzado" />
-  <img src="https://skillicons.dev/icons?i=cs" width="48" height="48" alt="C#" title="C# (.NET 8) — Nivel: Intermedio" />
-  <img src="https://skillicons.dev/icons?i=c" width="48" height="48" alt="C" title="C — Nivel: Intermedio" />
-  <img src="https://skillicons.dev/icons?i=js" width="48" height="48" alt="JavaScript" title="JavaScript — Nivel: Intermedio" />
-  <img src="https://skillicons.dev/icons?i=ts" width="48" height="48" alt="TypeScript" title="TypeScript — Nivel: Intermedio" />
-  <img src="https://skillicons.dev/icons?i=html" width="48" height="48" alt="HTML5" title="HTML5 — Nivel: Avanzado" />
-  <img src="https://skillicons.dev/icons?i=css" width="48" height="48" alt="CSS3" title="CSS3 — Nivel: Intermedio" />
-</p>
-
-### ⚙️ Frameworks y Desarrollo Web / Móvil
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=dotnet" width="48" height="48" alt=".NET 8" title=".NET 8 — Nivel: Intermedio" />
-  <img src="https://skillicons.dev/icons?i=react" width="48" height="48" alt="React / React Native" title="React & Expo / React Native — Nivel: Intermedio" />
-  <img src="https://skillicons.dev/icons?i=django" width="48" height="48" alt="Django" title="Django — Nivel: Intermedio" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/ionic/ionic-original.svg" width="48" height="48" alt="Ionic" title="Ionic — Nivel: Intermedio" />
-  <img src="https://skillicons.dev/icons?i=androidstudio" width="48" height="48" alt="Android" title="Desarrollo Android — Nivel: Intermedio" />
-</p>
-
-### 🗄️ Bases de Datos y DevOps
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=postgres" width="48" height="48" alt="PostgreSQL" title="PostgreSQL — Nivel: Intermedio" />
-  <img src="https://skillicons.dev/icons?i=mysql" width="48" height="48" alt="MySQL" title="MySQL — Nivel: Intermedio" />
-  <img src="https://skillicons.dev/icons?i=supabase" width="48" height="48" alt="Supabase" title="Supabase — Nivel: Intermedio" />
-  <img src="https://skillicons.dev/icons?i=git" width="48" height="48" alt="Git" title="Git — Nivel: Avanzado" />
-  <img src="https://skillicons.dev/icons?i=github" width="48" height="48" alt="GitHub" title="GitHub & CI/CD — Nivel: Avanzado" />
-  <img src="https://skillicons.dev/icons?i=docker" width="48" height="48" alt="Docker" title="Docker — Nivel: Básico" />
-  <img src="https://skillicons.dev/icons?i=vercel" width="48" height="48" alt="Vercel" title="Vercel — Nivel: Intermedio" />
-</p>
-
-### 📊 Análisis de Datos, Diseño y Ofimática
-<p align="left">
-  <img src="https://img.icons8.com/color/48/power-bi.png" width="48" height="48" alt="Power BI" title="Power BI — Nivel: Intermedio" />
-  <img src="https://img.icons8.com/color/48/microsoft-excel-2019--v1.png" width="48" height="48" alt="Microsoft Excel" title="Microsoft Excel — Nivel: Avanzado" />
-  <img src="https://img.icons8.com/color/48/microsoft-word-2019--v2.png" width="48" height="48" alt="Microsoft Word" title="Microsoft Word — Nivel: Avanzado" />
-  <img src="https://skillicons.dev/icons?i=figma" width="48" height="48" alt="Figma" title="Figma — Nivel: Intermedio" />
-  <img src="https://img.icons8.com/color/48/canva.png" width="48" height="48" alt="Canva" title="Canva — Nivel: Avanzado" />
-</p>
-
-* **Arquitectura, Redes e IA:** Principios SOLID · Integración de APIs REST · SQL y NoSQL · Redes de Datos · Automatización e Integración con Agentes de IA
-* **Metodologías y Habilidades Blandas:** Scrum / Metodologías Ágiles · Liderazgo · Gestión de Proyectos · Resolución de Problemas · Trabajo en Equipo · Comunicación Efectiva
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>💻 Lenguajes de Programación</h3>
+      <img src="https://skillicons.dev/icons?i=py" width="44" height="44" alt="Python" title="Python — Nivel: Avanzado" />
+      <img src="https://skillicons.dev/icons?i=java" width="44" height="44" alt="Java" title="Java — Nivel: Avanzado" />
+      <img src="https://skillicons.dev/icons?i=cs" width="44" height="44" alt="C#" title="C# (.NET 8) — Nivel: Intermedio" />
+      <img src="https://skillicons.dev/icons?i=c" width="44" height="44" alt="C" title="C — Nivel: Intermedio" />
+      <img src="https://skillicons.dev/icons?i=js" width="44" height="44" alt="JavaScript" title="JavaScript — Nivel: Intermedio" />
+      <img src="https://skillicons.dev/icons?i=ts" width="44" height="44" alt="TypeScript" title="TypeScript — Nivel: Intermedio" />
+      <img src="https://skillicons.dev/icons?i=html" width="44" height="44" alt="HTML5" title="HTML5 — Nivel: Avanzado" />
+      <img src="https://skillicons.dev/icons?i=css" width="44" height="44" alt="CSS3" title="CSS3 — Nivel: Intermedio" />
+    </td>
+    <td width="50%" valign="top">
+      <h3>⚙️ Frameworks y Desarrollo</h3>
+      <img src="https://skillicons.dev/icons?i=dotnet" width="44" height="44" alt=".NET 8" title=".NET 8 — Nivel: Intermedio" />
+      <img src="https://skillicons.dev/icons?i=react" width="44" height="44" alt="React / React Native" title="React & Expo / React Native — Nivel: Intermedio" />
+      <img src="https://skillicons.dev/icons?i=django" width="44" height="44" alt="Django" title="Django — Nivel: Intermedio" />
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/ionic/ionic-original.svg" width="44" height="44" alt="Ionic" title="Ionic — Nivel: Intermedio" />
+      <img src="https://skillicons.dev/icons?i=androidstudio" width="44" height="44" alt="Android" title="Desarrollo Android — Nivel: Intermedio" />
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🗄️ Bases de Datos y DevOps</h3>
+      <img src="https://skillicons.dev/icons?i=postgres" width="44" height="44" alt="PostgreSQL" title="PostgreSQL — Nivel: Intermedio" />
+      <img src="https://skillicons.dev/icons?i=mysql" width="44" height="44" alt="MySQL" title="MySQL — Nivel: Intermedio" />
+      <img src="https://skillicons.dev/icons?i=supabase" width="44" height="44" alt="Supabase" title="Supabase — Nivel: Intermedio" />
+      <img src="https://skillicons.dev/icons?i=git" width="44" height="44" alt="Git" title="Git — Nivel: Avanzado" />
+      <img src="https://skillicons.dev/icons?i=github" width="44" height="44" alt="GitHub" title="GitHub & CI/CD — Nivel: Avanzado" />
+      <img src="https://skillicons.dev/icons?i=docker" width="44" height="44" alt="Docker" title="Docker — Nivel: Básico" />
+      <img src="https://skillicons.dev/icons?i=vercel" width="44" height="44" alt="Vercel" title="Vercel — Nivel: Intermedio" />
+    </td>
+    <td width="50%" valign="top">
+      <h3>📊 Datos, Diseño y Ofimática</h3>
+      <img src="https://img.icons8.com/color/48/power-bi.png" width="44" height="44" alt="Power BI" title="Power BI — Nivel: Intermedio" />
+      <img src="https://img.icons8.com/color/48/microsoft-excel-2019--v1.png" width="44" height="44" alt="Microsoft Excel" title="Microsoft Excel — Nivel: Avanzado" />
+      <img src="https://img.icons8.com/color/48/microsoft-word-2019--v2.png" width="44" height="44" alt="Microsoft Word" title="Microsoft Word — Nivel: Avanzado" />
+      <img src="https://skillicons.dev/icons?i=figma" width="44" height="44" alt="Figma" title="Figma — Nivel: Intermedio" />
+      <img src="https://img.icons8.com/color/48/canva.png" width="44" height="44" alt="Canva" title="Canva — Nivel: Avanzado" />
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🧠 Arquitectura, Redes e IA</h3>
+      Principios SOLID · Integración de APIs REST · SQL y NoSQL · Redes de Datos · Automatización e Integración con Agentes de IA
+    </td>
+    <td width="50%" valign="top">
+      <h3>🤝 Metodologías y Habilidades Blandas</h3>
+      Scrum / Metodologías Ágiles · Liderazgo · Gestión de Proyectos · Resolución de Problemas · Trabajo en Equipo · Comunicación Efectiva
+    </td>
+  </tr>
+</table>
 
 ---
 
 ## 🚀 Proyectos Destacados
 
-### 🏗️ HUELLIX — Plataforma de Logística y Recepción con Huella Digital
-* **Rol:** Arquitectura de Software / Backend & DevOps
-* **Stack:** `.NET 8`, `PostgreSQL`, `React`, `Expo / React Native`, `Vercel`, `Render`, `Supabase`
-* Plataforma empresarial desarrollada para **SIPECOM S.A.** que integra portales web (Administrador y Proveedores), API backend, servicio de chatbot y aplicación móvil.
-* Participación en la arquitectura del sistema, autenticación y autorización (**RBAC**), seguridad y pipelines de **CI/CD**.
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🫆 HUELLIX</h3>
+      <strong>Plataforma de Logística y Recepción con Huella Digital</strong><br />
+      <em>Rol:</em> Arquitectura de Software / Backend & DevOps<br />
+      <em>Stack:</em> <code>.NET 8</code> <code>PostgreSQL</code> <code>React</code> <code>Expo / React Native</code> <code>Vercel</code> <code>Render</code> <code>Supabase</code><br /><br />
+      Plataforma empresarial desarrollada para <strong>SIPECOM S.A.</strong> con portales web (Administrador y Proveedores), API backend, chatbot y app móvil. Participación en arquitectura, autenticación/autorización (<strong>RBAC</strong>), seguridad y pipelines de <strong>CI/CD</strong>.
+    </td>
+    <td width="50%" valign="top">
+      <h3>🧩 Teo + Tea App</h3>
+      <strong>Aplicación Móvil Inclusiva</strong><br />
+      <em>Rol:</em> Desarrollo Frontend / Móvil<br />
+      <em>Stack:</em> <code>Ionic</code> <code>React</code> <code>TypeScript</code><br /><br />
+      Aplicación móvil multiplataforma desarrollada para la <strong>Fundación Sendero Azul</strong>, enfocada en pantallas de bienvenida animadas, identidad visual accesible y componentes interactivos orientados a la experiencia de usuario.
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🏡 Roomy Campus</h3>
+      <strong>Búsqueda de Alojamiento y Roommates</strong><br />
+      <em>Rol:</em> Desarrollo Android<br />
+      <em>Stack:</em> <code>Android</code> <code>APIs de Mapas</code> <code>Geolocalización</code><br /><br />
+      Aplicación móvil académica orientada a conectar estudiantes universitarios en la búsqueda de vivienda compartida, integrando geolocalización y autocompletado de direcciones.
+    </td>
+    <td width="50%" valign="top">
+      <h3>🧭 Búsqueda de Rutas con Grafos</h3>
+      <strong>Proyecto de Algoritmos</strong><br />
+      <em>Rol:</em> Desarrollo en Java<br />
+      <em>Stack:</em> <code>Java</code> <code>Estructuras de Datos</code> <code>Grafos</code><br /><br />
+      Implementación en Java de estructuras de datos de grafos y algoritmos de búsqueda de caminos óptimos aplicados a navegación y análisis de redes.
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2" valign="top">
+      <h3>🗄️ Integración y Gestión de Datos SQL–Python</h3>
+      <strong>Proyecto de Bases de Datos</strong><br />
+      <em>Rol:</em> Desarrollo Backend / Datos<br />
+      <em>Stack:</em> <code>SQL</code> <code>Python</code> <code>Desarrollo Web</code><br /><br />
+      Aplicación web que integra bases de datos relacionales SQL con Python para la consulta, procesamiento y visualización estructurada de información.
+    </td>
+  </tr>
+</table>
 
-### 💙 Teo + Tea App — Aplicación Móvil Inclusiva
-* **Rol:** Desarrollo Frontend / Móvil
-* **Stack:** `Ionic`, `React`, `TypeScript`
-* Aplicación móvil multiplataforma desarrollada para la **Fundación Sendero Azul**, enfocada en pantallas de bienvenida animadas, identidad visual accesible y componentes interactivos orientados a la experiencia de usuario.
-
-### 🏠 Roomy Campus — Búsqueda de Alojamiento y Roommates
-* **Rol:** Desarrollo Android
-* **Stack:** `Android`, `APIs de Mapas / Geolocalización`
-* Aplicación móvil académica orientada a conectar estudiantes universitarios en la búsqueda de vivienda compartida, integrando geolocalización y autocompletado de direcciones.
-
-### 🗺️ Sistema de Búsqueda de Rutas con Grafos — Algoritmos
-* **Rol:** Desarrollo en Java
-* **Stack:** `Java`, `Estructuras de Datos`, `Algoritmos de Grafos`
-* Implementación de estructuras de grafos y algoritmos de búsqueda de caminos óptimos aplicados a navegación y análisis de redes.
-
-### 🗄️ Integración y Gestión de Datos SQL–Python — Bases de Datos
-* **Rol:** Desarrollo Backend / Datos
-* **Stack:** `SQL`, `Python`, `Desarrollo Web`
-* Aplicación web que integra bases de datos relacionales SQL con Python para la consulta, procesamiento y visualización estructurada de información.
-
+---
 ---
 
 ## 🎓 Educación, Certificaciones e Idiomas
