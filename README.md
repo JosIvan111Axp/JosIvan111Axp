@@ -5,9 +5,6 @@ Estudiante de tercer año de **Ingeniería en Ciencias de la Computación** en l
 
 Actualmente busco oportunidades de **pasantía o posición junior** en **desarrollo de software** o **ingeniería de datos**, con disponibilidad inmediata para aportar en entornos colaborativos y seguir creciendo en desarrollo web/móvil avanzado y ciberseguridad.
 
----
-
-## 📫 Contacto
 
 <p align="left">
   <a href="mailto:joseivansalazarmacias@gmail.com" title="Correo personal">
@@ -120,28 +117,36 @@ Actualmente busco oportunidades de **pasantía o posición junior** en **desarro
     </td>
   </tr>
   <tr>
-    <td colspan="2" valign="top">
+    <td width="50%" valign="top">
       <h3>🗄️ Integración y Gestión de Datos SQL–Python</h3>
       <strong>Proyecto de Bases de Datos</strong><br />
       <em>Rol:</em> Desarrollo Backend / Datos<br />
       <em>Stack:</em> <code>SQL</code> <code>Python</code> <code>Desarrollo Web</code><br /><br />
       Aplicación web que integra bases de datos relacionales SQL con Python para la consulta, procesamiento y visualización estructurada de información.
     </td>
+    <td width="50%" valign="top">
+      <h3>⚙️ Analizador y Compilador</h3>
+      <strong>Fases de Compilación</strong><br />
+      <em>Rol:</em> Desarrollo / Lenguajes de Programación<br />
+      <em>Stack:</em> <code>C</code> <code>Python</code> <code>Estructuras de Datos</code><br /><br />
+      Implementación de las fases principales de un compilador. El proyecto abarca un diseño profundo pasando por las etapas de análisis léxico, sintáctico y semántico.
+    </td>
   </tr>
 </table>
 
 ---
----
 
 ## 🎓 Educación, Certificaciones e Idiomas
 
-* **Educación:**
-  * Ingeniería en Ciencias de la Computación — **ESPOL** (01/2024 – Actualidad)
-  * Bachillerato Internacional y Bachiller en Física, Matemáticas y Química — **Colegio Politécnico (COPOL)** (03/2010 – 02/2024)
-* **Certificaciones:**
-  * Primeros Auxilios Básicos — Gobierno Ecuatoriano / Cruz Roja Ecuatoriana (09/2026)
-  * Inglés Avanzado — COPOL (01/2025)
-  * Curso de Pensamiento Lógico: Algoritmos y Diagramas de Flujo — Platzi (12/2024)
-  * Curso de Habilidades Blandas para el Desarrollo Profesional — Platzi (07/2024)
+- **Educación:**
+  - Ingeniería en Ciencias de la Computación — **ESPOL** (01/2024 – Actualidad)
+  - Bachillerato Internacional y Bachiller en Física, Matemáticas y Química — **Colegio Politécnico (COPOL)** (03/2010 – 02/2024)
+- **Certificaciones:**
+  - Primeros Auxilios Básicos — Gobierno Ecuatoriano / Cruz Roja Ecuatoriana (09/2026)
+  - Inglés Avanzado — COPOL (01/2025)
+  - Curso de Pensamiento Lógico: Algoritmos y Diagramas de Flujo — Platzi (12/2024)
+  - Curso de Habilidades Blandas para el Desarrollo Profesional — Platzi (07/2024)
+  - Licencia de Conducir Tipo B — República del Ecuador (07/2024 – 08/2029)
+- **Idiomas:** Español (Nativo) · Inglés (Avanzado C1/C2) · Francés (Básico A1/A2) · Portugués (Básico A1/A2)
   * Licencia de Conducir Tipo B — República del Ecuador (07/2024 – 08/2029)
 * **Idiomas:** Español (Nativo) · Inglés (Avanzado C1/C2) · Francés (Básico A1/A2) · Portugués (Básico A1/A2)
