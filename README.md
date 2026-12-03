@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./banner.png" alt="Banner José Iván Salazar Macías" width="100%" />
+  <img src="/banner.png" alt="Banner José Iván Salazar Macías" width="100%" />
 </p>
 
 # Hola, soy José Iván Salazar Macías
