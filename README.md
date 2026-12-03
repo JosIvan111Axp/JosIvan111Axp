@@ -1,8 +1,5 @@
-<p align="center">
-  <img src="./banner.png" alt="Banner José Iván Salazar Macías" width="100%" />
-</p>
 
-# Hola, soy José Iván Salazar Macías
+# Hola, soy José Iván Salazar Macías 🌀
 
 Estudiante de tercer año de **Ingeniería en Ciencias de la Computación** en la **Escuela Superior Politécnica del Litoral (ESPOL)** en Guayaquil, Ecuador. Combino bases sólidas en desarrollo de software, arquitectura, bases de datos y algoritmos con **principios SOLID**, **metodologías ágiles (Scrum)**, liderazgo y trabajo en equipo.
 
