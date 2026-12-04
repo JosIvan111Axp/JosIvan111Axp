@@ -203,13 +203,13 @@ Actualmente busco oportunidades de **pasantía o posición junior** en **desarro
 
 - ---
 
+---
+
 ## 📞 Información de Contacto Directo
 
-* **Correo Institucional (ESPOL):** `josesala@espol.edu.ec`
-* **Teléfono / WhatsApp:** `+593 99 111 9689`
-* **Usuario de GitHub:** `@JosIvan111Axp`
-* **Ubicación:** Guayaquil, Ecuador
-
-**Correo Personal:**
-```text
-joseivansalazarmacias@gmail.com
+**Correo Personal:** `joseivansalazarmacias@gmail.com`  
+**Correo Institucional (ESPOL):** `josesala@espol.edu.ec`  
+**Teléfono / WhatsApp:** `+593 99 111 9689`  
+**Usuario de GitHub:** `@JosIvan111Axp`  
+**LinkedIn:** `[https://www.linkedin.com/in/jos%C3%A9-iv%C3%A1n-salazar-macias-8b6240337/](https://www.linkedin.com/in/jos%C3%A9-iv%C3%A1n-salazar-macias-8b6240337/)`  
+**Ubicación:** `Guayaquil, Ecuador`
