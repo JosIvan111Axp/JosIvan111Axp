@@ -197,5 +197,13 @@ Actualmente busco oportunidades de **pasantía o posición junior** en **desarro
   - Curso de Habilidades Blandas para el Desarrollo Profesional — Platzi (07/2024)
   - Licencia de Conducir Tipo B — República del Ecuador (07/2024 – 08/2029)
 - **Idiomas:** Español (Nativo) · Inglés (Avanzado C1/C2) · Francés (Básico A1/A2) · Portugués (Básico A1/A2)
-  * Licencia de Conducir Tipo B — República del Ecuador (07/2024 – 08/2029)
-* **Idiomas:** Español (Nativo) · Inglés (Avanzado C1/C2) · Francés (Básico A1/A2) · Portugués (Básico A1/A2)
+
+- ---
+
+## 📞 Información de Contacto Directo
+
+* **Correo Personal:** `joseivansalazarmacias@gmail.com`
+* **Correo Institucional (ESPOL):** `josesala@espol.edu.ec`
+* **Teléfono / WhatsApp:** `+593 99 111 9689`
+* **Usuario de GitHub:** `@JosIvan111Axp`
+* **Ubicación:** Guayaquil, Ecuador
