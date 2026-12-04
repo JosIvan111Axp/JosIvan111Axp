@@ -1,12 +1,13 @@
 
-# Hola, soy José Iván Salazar Macías 🌀
+# Hola, soy José Iván Salazar Macías 
 
 Estudiante de tercer año de **Ingeniería en Ciencias de la Computación** en la **Escuela Superior Politécnica del Litoral (ESPOL)** en Guayaquil, Ecuador. Combino bases sólidas en desarrollo de software, arquitectura, bases de datos y algoritmos con **principios SOLID**, **metodologías ágiles (Scrum)**, liderazgo y trabajo en equipo.
 
 Actualmente busco oportunidades de **pasantía o posición junior** en **desarrollo de software** o **ingeniería de datos**, con disponibilidad inmediata para aportar en entornos colaborativos y seguir creciendo en desarrollo web/móvil avanzado e inteligencia artificial.
 
 
-<p align="left">
+
+<p align="center">
   <a href="mailto:joseivansalazarmacias@gmail.com" title="Correo personal">
     <img src="https://img.shields.io/badge/Correo_Personal-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Correo Personal" />
   </a>
