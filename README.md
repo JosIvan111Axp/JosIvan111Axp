@@ -23,49 +23,98 @@ Actualmente busco oportunidades de **pasantía o posición junior** en **desarro
 </p>
 
 ---
-
 ## 🛠️ Habilidades y Herramientas
 
 <table>
   <tr>
     <td width="50%" valign="top">
       <h3>💻 Lenguajes de Programación</h3>
-      <img src="https://skillicons.dev/icons?i=py" width="44" height="44" alt="Python" title="Python — Nivel: Avanzado" />
-      <img src="https://skillicons.dev/icons?i=java" width="44" height="44" alt="Java" title="Java — Nivel: Avanzado" />
-      <img src="https://skillicons.dev/icons?i=cs" width="44" height="44" alt="C#" title="C# (.NET 8) — Nivel: Intermedio" />
-      <img src="https://skillicons.dev/icons?i=c" width="44" height="44" alt="C" title="C — Nivel: Intermedio" />
-      <img src="https://skillicons.dev/icons?i=js" width="44" height="44" alt="JavaScript" title="JavaScript — Nivel: Intermedio" />
-      <img src="https://skillicons.dev/icons?i=ts" width="44" height="44" alt="TypeScript" title="TypeScript — Nivel: Intermedio" />
-      <img src="https://skillicons.dev/icons?i=html" width="44" height="44" alt="HTML5" title="HTML5 — Nivel: Avanzado" />
-      <img src="https://skillicons.dev/icons?i=css" width="44" height="44" alt="CSS3" title="CSS3 — Nivel: Intermedio" />
+      <a href="https://www.python.org/downloads/" target="_blank">
+        <img src="https://skillicons.dev/icons?i=py" width="44" height="44" alt="Python" title="Python — Nivel: Avanzado" />
+      </a>
+      <a href="https://dev.java/download/" target="_blank">
+        <img src="https://skillicons.dev/icons?i=java" width="44" height="44" alt="Java" title="Java — Nivel: Avanzado" />
+      </a>
+      <a href="https://dotnet.microsoft.com/es-es/languages/csharp" target="_blank">
+        <img src="https://skillicons.dev/icons?i=cs" width="44" height="44" alt="C#" title="C# (.NET 8) — Nivel: Intermedio" />
+      </a>
+      <a href="https://www.google.com/search?q=lenguaje+de+programacion+C+documentacion" target="_blank">
+        <img src="https://skillicons.dev/icons?i=c" width="44" height="44" alt="C" title="C — Nivel: Intermedio" />
+      </a>
+      <a href="https://developer.mozilla.org/es/docs/Web/JavaScript" target="_blank">
+        <img src="https://skillicons.dev/icons?i=js" width="44" height="44" alt="JavaScript" title="JavaScript — Nivel: Intermedio" />
+      </a>
+      <a href="https://www.typescriptlang.org/download/" target="_blank">
+        <img src="https://skillicons.dev/icons?i=ts" width="44" height="44" alt="TypeScript" title="TypeScript — Nivel: Intermedio" />
+      </a>
+      <a href="https://developer.mozilla.org/es/docs/Web/HTML" target="_blank">
+        <img src="https://skillicons.dev/icons?i=html" width="44" height="44" alt="HTML5" title="HTML5 — Nivel: Avanzado" />
+      </a>
+      <a href="https://developer.mozilla.org/es/docs/Web/CSS" target="_blank">
+        <img src="https://skillicons.dev/icons?i=css" width="44" height="44" alt="CSS3" title="CSS3 — Nivel: Intermedio" />
+      </a>
     </td>
     <td width="50%" valign="top">
       <h3>⚙️ Frameworks y Desarrollo</h3>
-      <img src="https://skillicons.dev/icons?i=dotnet" width="44" height="44" alt=".NET 8" title=".NET 8 — Nivel: Intermedio" />
-      <img src="https://skillicons.dev/icons?i=react" width="44" height="44" alt="React / React Native" title="React & Expo / React Native — Nivel: Intermedio" />
-      <img src="https://skillicons.dev/icons?i=django" width="44" height="44" alt="Django" title="Django — Nivel: Intermedio" />
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/ionic/ionic-original.svg" width="44" height="44" alt="Ionic" title="Ionic — Nivel: Intermedio" />
-      <img src="https://skillicons.dev/icons?i=androidstudio" width="44" height="44" alt="Android" title="Desarrollo Android — Nivel: Intermedio" />
+      <a href="https://dotnet.microsoft.com/es-es/download/dotnet/8.0" target="_blank">
+        <img src="https://skillicons.dev/icons?i=dotnet" width="44" height="44" alt=".NET 8" title=".NET 8 — Nivel: Intermedio" />
+      </a>
+      <a href="https://react.dev/" target="_blank">
+        <img src="https://skillicons.dev/icons?i=react" width="44" height="44" alt="React / React Native" title="React & Expo / React Native — Nivel: Intermedio" />
+      </a>
+      <a href="https://www.djangoproject.com/" target="_blank">
+        <img src="https://skillicons.dev/icons?i=django" width="44" height="44" alt="Django" title="Django — Nivel: Intermedio" />
+      </a>
+      <a href="https://ionicframework.com/" target="_blank">
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/ionic/ionic-original.svg" width="44" height="44" alt="Ionic" title="Ionic — Nivel: Intermedio" />
+      </a>
+      <a href="https://developer.android.com/studio" target="_blank">
+        <img src="https://skillicons.dev/icons?i=androidstudio" width="44" height="44" alt="Android" title="Desarrollo Android — Nivel: Intermedio" />
+      </a>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
       <h3>🗄️ Bases de Datos y DevOps</h3>
-      <img src="https://skillicons.dev/icons?i=postgres" width="44" height="44" alt="PostgreSQL" title="PostgreSQL — Nivel: Intermedio" />
-      <img src="https://skillicons.dev/icons?i=mysql" width="44" height="44" alt="MySQL" title="MySQL — Nivel: Intermedio" />
-      <img src="https://skillicons.dev/icons?i=supabase" width="44" height="44" alt="Supabase" title="Supabase — Nivel: Intermedio" />
-      <img src="https://skillicons.dev/icons?i=git" width="44" height="44" alt="Git" title="Git — Nivel: Avanzado" />
-      <img src="https://skillicons.dev/icons?i=github" width="44" height="44" alt="GitHub" title="GitHub & CI/CD — Nivel: Avanzado" />
-      <img src="https://skillicons.dev/icons?i=docker" width="44" height="44" alt="Docker" title="Docker — Nivel: Básico" />
-      <img src="https://skillicons.dev/icons?i=vercel" width="44" height="44" alt="Vercel" title="Vercel — Nivel: Intermedio" />
+      <a href="https://www.postgresql.org/download/" target="_blank">
+        <img src="https://skillicons.dev/icons?i=postgres" width="44" height="44" alt="PostgreSQL" title="PostgreSQL — Nivel: Intermedio" />
+      </a>
+      <a href="https://dev.mysql.com/downloads/" target="_blank">
+        <img src="https://skillicons.dev/icons?i=mysql" width="44" height="44" alt="MySQL" title="MySQL — Nivel: Intermedio" />
+      </a>
+      <a href="https://supabase.com/" target="_blank">
+        <img src="https://skillicons.dev/icons?i=supabase" width="44" height="44" alt="Supabase" title="Supabase — Nivel: Intermedio" />
+      </a>
+      <a href="https://git-scm.com/downloads" target="_blank">
+        <img src="https://skillicons.dev/icons?i=git" width="44" height="44" alt="Git" title="Git — Nivel: Avanzado" />
+      </a>
+      <a href="https://github.com/features/actions" target="_blank">
+        <img src="https://skillicons.dev/icons?i=github" width="44" height="44" alt="GitHub" title="GitHub & CI/CD — Nivel: Avanzado" />
+      </a>
+      <a href="https://www.docker.com/products/docker-desktop/" target="_blank">
+        <img src="https://skillicons.dev/icons?i=docker" width="44" height="44" alt="Docker" title="Docker — Nivel: Básico" />
+      </a>
+      <a href="https://vercel.com/" target="_blank">
+        <img src="https://skillicons.dev/icons?i=vercel" width="44" height="44" alt="Vercel" title="Vercel — Nivel: Intermedio" />
+      </a>
     </td>
     <td width="50%" valign="top">
       <h3>📊 Datos, Diseño y Ofimática</h3>
-      <img src="https://img.icons8.com/color/48/power-bi.png" width="44" height="44" alt="Power BI" title="Power BI — Nivel: Intermedio" />
-      <img src="https://img.icons8.com/color/48/microsoft-excel-2019--v1.png" width="44" height="44" alt="Microsoft Excel" title="Microsoft Excel — Nivel: Avanzado" />
-      <img src="https://img.icons8.com/color/48/microsoft-word-2019--v2.png" width="44" height="44" alt="Microsoft Word" title="Microsoft Word — Nivel: Avanzado" />
-      <img src="https://skillicons.dev/icons?i=figma" width="44" height="44" alt="Figma" title="Figma — Nivel: Intermedio" />
-      <img src="https://img.icons8.com/color/48/canva.png" width="44" height="44" alt="Canva" title="Canva — Nivel: Avanzado" />
+      <a href="https://powerbi.microsoft.com/" target="_blank">
+        <img src="https://img.icons8.com/color/48/power-bi.png" width="44" height="44" alt="Power BI" title="Power BI — Nivel: Intermedio" />
+      </a>
+      <a href="https://www.microsoft.com/microsoft-365/excel" target="_blank">
+        <img src="https://img.icons8.com/color/48/microsoft-excel-2019--v1.png" width="44" height="44" alt="Microsoft Excel" title="Microsoft Excel — Nivel: Avanzado" />
+      </a>
+      <a href="https://www.microsoft.com/microsoft-365/word" target="_blank">
+        <img src="https://img.icons8.com/color/48/microsoft-word-2019--v2.png" width="44" height="44" alt="Microsoft Word" title="Microsoft Word — Nivel: Avanzado" />
+      </a>
+      <a href="https://www.figma.com/" target="_blank">
+        <img src="https://skillicons.dev/icons?i=figma" width="44" height="44" alt="Figma" title="Figma — Nivel: Intermedio" />
+      </a>
+      <a href="https://www.canva.com/" target="_blank">
+        <img src="https://img.icons8.com/color/48/canva.png" width="44" height="44" alt="Canva" title="Canva — Nivel: Avanzado" />
+      </a>
     </td>
   </tr>
   <tr>
@@ -81,7 +130,6 @@ Actualmente busco oportunidades de **pasantía o posición junior** en **desarro
 </table>
 
 ---
-
 ## 🚀 Proyectos Destacados
 
 <table>
