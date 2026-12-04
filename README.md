@@ -8,11 +8,14 @@ Actualmente busco oportunidades de **pasantía o posición junior** en **desarro
 
 
 <p align="center">
-  <a href="mailto:joseivansalazarmacias@gmail.com" title="Correo personal">
+  <a href="#-información-de-contacto-directo" title="Ver correo personal para copiar">
     <img src="https://img.shields.io/badge/Correo_Personal-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Correo Personal" />
   </a>
-  <a href="mailto:josesala@espol.edu.ec" title="Correo institucional ESPOL (Microsoft)">
-    <img src="https://img.shields.io/badge/Correo_ESPOL-0078D4?style=for-the-badge&logo=microsoft&logoColor=white" alt="Correo ESPOL" />
+  <a href="#-información-de-contacto-directo" title="Ver correo ESPOL para copiar">
+    <img src="https://img.shields.io/badge/Correo_ESPOL-0078D4?style=for-the-badge&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0id2hpdGUiPjxwYXRoIGQ9Ik0yIDJoOS41djkuNUgyVjJ6bTEwLjUgMEgyMnY5LjVoLTkuNVYyek0yIDEyLjVoOS41VjIySDJ2LTkuNXptMTAuNSAwaDkuNVYyMmgtOS41di05LjV6Ii8+PC9zdmc+" alt="Correo ESPOL" />
+  </a>
+  <a href="https://www.linkedin.com/in/jos%C3%A9-iv%C3%A1n-salazar-macias-8b6240337/" target="_blank" title="LinkedIn">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
   <a href="https://wa.me/593991119689" target="_blank" title="WhatsApp">
     <img src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp" />
