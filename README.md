@@ -14,15 +14,15 @@ Actualmente busco oportunidades de **pasantía o posición junior** en **desarro
   <a href="#-información-de-contacto-directo" title="Ver correo ESPOL para copiar">
     <img src="https://img.shields.io/badge/Correo_ESPOL-0078D4?style=for-the-badge&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0id2hpdGUiPjxwYXRoIGQ9Ik0yIDJoOS41djkuNUgyVjJ6bTEwLjUgMEgyMnY5LjVoLTkuNVYyek0yIDEyLjVoOS41VjIySDJ2LTkuNXptMTAuNSAwaDkuNVYyMmgtOS41di05LjV6Ii8+PC9zdmc+" alt="Correo ESPOL" />
   </a>
-  <a href="https://www.linkedin.com/in/jos%C3%A9-iv%C3%A1n-salazar-macias-8b6240337/" target="_blank" title="LinkedIn">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
   <a href="https://wa.me/593991119689" target="_blank" title="WhatsApp">
     <img src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp" />
   </a>
   <a href="https://github.com/JosIvan111Axp" target="_blank" title="GitHub">
     <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
   </a>
+  <a href="https://www.linkedin.com/in/jos%C3%A9-iv%C3%A1n-salazar-macias-8b6240337/" target="_blank" title="LinkedIn">
+  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0id2hpdGUiPjxwYXRoIGQ9Ik0xOSAzSDVjLTEuMSAwLTIgLjktMiAydjE0YzAgMS4xLjkgMiAyIDJoMTRjMS4xIDAgMi0uOSAyLTJWNWMwLTEuMS0uOS0yLTItMnpNOCAxOWgtM1YtOWgzdjEwem0tMS41LTExLjJjLS45IDAtMS43LS44LTEuNy0xLjdTNS42IDQuNCA2LjUgNC40czEuNy44IDEuNyAxLjctLjggMS43LTEuNyAxLjd6TTIwIDE5aC0zdi01LjZjMC0xLjMtLjAtMy0xLjgtMy0xLjggMC0yLjEgMS40LTIuMSAyLjl2NS43aC0zVi05aDIuOHYxLjRoLjFjLjQtLjggMS4zLTEuNyAyLjgtMS43IDMgMCAzLjUgMiAzLjUgNC42VDE5IDF6Ii8+PC9zdmc+" alt="LinkedIn" />
+</a>
 </p>
 
 ---
@@ -205,8 +205,11 @@ Actualmente busco oportunidades de **pasantía o posición junior** en **desarro
 
 ## 📞 Información de Contacto Directo
 
-* **Correo Personal:** `joseivansalazarmacias@gmail.com`
 * **Correo Institucional (ESPOL):** `josesala@espol.edu.ec`
 * **Teléfono / WhatsApp:** `+593 99 111 9689`
 * **Usuario de GitHub:** `@JosIvan111Axp`
 * **Ubicación:** Guayaquil, Ecuador
+
+**Correo Personal:**
+```text
+joseivansalazarmacias@gmail.com
