@@ -3,7 +3,7 @@
 
 Estudiante de tercer año de **Ingeniería en Ciencias de la Computación** en la **Escuela Superior Politécnica del Litoral (ESPOL)** en Guayaquil, Ecuador. Combino bases sólidas en desarrollo de software, arquitectura, bases de datos y algoritmos con **principios SOLID**, **metodologías ágiles (Scrum)**, liderazgo y trabajo en equipo.
 
-Actualmente busco oportunidades de **pasantía o posición junior** en **desarrollo de software** o **ingeniería de datos**, con disponibilidad inmediata para aportar en entornos colaborativos y seguir creciendo en desarrollo web/móvil avanzado y ciberseguridad.
+Actualmente busco oportunidades de **pasantía o posición junior** en **desarrollo de software** o **ingeniería de datos**, con disponibilidad inmediata para aportar en entornos colaborativos y seguir creciendo en desarrollo web/móvil avanzado e inteligencia artificial.
 
 
 <p align="left">
