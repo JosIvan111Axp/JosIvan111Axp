@@ -1,10 +1,5 @@
-<h1>Hola, soy José Iván Salazar Macías          <img src="https://user-images.githubusercontent.com/74038190/226127923-0e8b7792-7b3c-462b-951b-63c96ba1a5af.gif" height="86" align="absmiddle" alt="Animación de perfil" /></h1>
-<table>
-  <tr>
-    <td valign="middle"><h1>Hola, soy José Iván Salazar Macías</h1></td>
-    <td valign="middle"><img src="https://user-images.githubusercontent.com/74038190/226127923-0e8b7792-7b3c-462b-951b-63c96ba1a5af.gif" height="44" alt="Animación de perfil" /></td>
-  </tr>
-</table>
+<h1>Hola, soy José Iván Salazar Macías ㅤㅤㅤㅤㅤ         <img src="https://user-images.githubusercontent.com/74038190/226127923-0e8b7792-7b3c-462b-951b-63c96ba1a5af.gif" height="56" align="absmiddle" alt="Animación de perfil" /></h1>
+
 Estudiante de tercer año de **Ingeniería en Ciencias de la Computación** en la **Escuela Superior Politécnica del Litoral (ESPOL)** en Guayaquil, Ecuador. Combino bases sólidas en desarrollo de software, arquitectura, bases de datos y algoritmos con **principios SOLID**, **metodologías ágiles (Scrum)**, liderazgo y trabajo en equipo.
 
 Actualmente busco oportunidades de **pasantía o posición junior** en **desarrollo de software** o **ingeniería de datos**, con disponibilidad inmediata para aportar en entornos colaborativos y seguir creciendo en desarrollo web/móvil avanzado e inteligencia artificial.
@@ -136,7 +131,7 @@ Actualmente busco oportunidades de **pasantía o posición junior** en **desarro
 </table>
 
 ---
-<h1>      <img src="https://user-images.githubusercontent.com/74038190/226127923-0e8b7792-7b3c-462b-951b-63c96ba1a5af.gif" height="86" align="absmiddle" alt="Animación de perfil" /> Proyectos Destacados</h1>
+<h1>      <img src="https://private-user-images.githubusercontent.com/74038190/240815616-7b282ec6-fcc3-4600-90a7-2c3140549f58.gif?jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3OTY0NTA4NDMsIm5iZiI6MTc5NjQ1MDU0MywicGF0aCI6Ii83NDAzODE5MC8yNDA4MTU2MTYtN2IyODJlYzYtZmNjMy00NjAwLTkwYTctMmMzMTQwNTQ5ZjU4LmdpZj9YLUFtei1BbGdvcml0aG09QVdTNC1ITUFDLVNIQTI1NiZYLUFtei1DcmVkZW50aWFsPUFLSUFWQ09EWUxTQTUzUFFLNFpBJTJGMjAyNjEyMDUlMkZ1cy1lYXN0LTElMkZzMyUyRmF3czRfcmVxdWVzdCZYLUFtei1EYXRlPTIwMjYxMjA1VDA2MDIyM1omWC1BbXotRXhwaXJlcz0zMDAmWC1BbXotU2lnbmF0dXJlPTdkYWMxOTc3OTNmODg5NjBiOTEyNzEyYTdjNWQ2NmIwYzQ0ZGU1NzRmOWE3ZDI2NTkxYmQ5NDJmYTQwZjUzMTUmWC1BbXotU2lnbmVkSGVhZGVycz1ob3N0JnJlc3BvbnNlLWNvbnRlbnQtdHlwZT1pbWFnZSUyRmdpZiJ9.zxPcTmkhydWRL4tQdblFeqU27Xx20Uq9ivP06YvCy8A" height="86" align="absmiddle" alt="Animación de perfil" height="86" align="absmiddle" alt="Animación de perfil" /> Proyectos Destacados</h1>
 <table>
   <tr>
     <td width="50%" valign="top">
@@ -203,9 +198,10 @@ Actualmente busco oportunidades de **pasantía o posición junior** en **desarro
 - **Idiomas:** Español (Nativo) · Inglés (Avanzado C1/C2) · Francés (Básico A1/A2) · Portugués (Básico A1/A2)
 
 - ---
-
 ---
-<h1>      <img src="https://private-user-images.githubusercontent.com/74038190/240815616-7b282ec6-fcc3-4600-90a7-2c3140549f58.gif?jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3OTY0NTA4NDMsIm5iZiI6MTc5NjQ1MDU0MywicGF0aCI6Ii83NDAzODE5MC8yNDA4MTU2MTYtN2IyODJlYzYtZmNjMy00NjAwLTkwYTctMmMzMTQwNTQ5ZjU4LmdpZj9YLUFtei1BbGdvcml0aG09QVdTNC1ITUFDLVNIQTI1NiZYLUFtei1DcmVkZW50aWFsPUFLSUFWQ09EWUxTQTUzUFFLNFpBJTJGMjAyNjEyMDUlMkZ1cy1lYXN0LTElMkZzMyUyRmF3czRfcmVxdWVzdCZYLUFtei1EYXRlPTIwMjYxMjA1VDA2MDIyM1omWC1BbXotRXhwaXJlcz0zMDAmWC1BbXotU2lnbmF0dXJlPTdkYWMxOTc3OTNmODg5NjBiOTEyNzEyYTdjNWQ2NmIwYzQ0ZGU1NzRmOWE3ZDI2NTkxYmQ5NDJmYTQwZjUzMTUmWC1BbXotU2lnbmVkSGVhZGVycz1ob3N0JnJlc3BvbnNlLWNvbnRlbnQtdHlwZT1pbWFnZSUyRmdpZiJ9.zxPcTmkhydWRL4tQdblFeqU27Xx20Uq9ivP06YvCy8A" height="86" align="absmiddle" alt="Animación de perfil" /> Información de Contacto Directo</h1>
+
+## 📞 Información de Contacto Directo
+
 **Correo Personal:** `joseivansalazarmacias@gmail.com`  
 **Correo Institucional (ESPOL):** `josesala@espol.edu.ec`  
 **Teléfono / WhatsApp:** `+593 99 111 9689`  
