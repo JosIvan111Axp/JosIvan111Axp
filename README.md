@@ -199,7 +199,7 @@ Actualmente busco oportunidades de **pasantía o posición junior** en **desarro
 
 ---
 
-## 📞 Información de Contacto Directo
+<h1>      <img src="https://private-user-images.githubusercontent.com/74038190/238201078-6f564d9a-467a-4bba-ad3a-8527c8ab79ae.gif?jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3OTY0NTA4NDMsIm5iZiI6MTc5NjQ1MDU0MywicGF0aCI6Ii83NDAzODE5MC8yMzgyMDEwNzgtNmY1NjRkOWEtNDY3YS00YmJhLWFkM2EtODUyN2M4YWI3OWFlLmdpZj9YLUFtei1BbGdvcml0aG09QVdTNC1ITUFDLVNIQTI1NiZYLUFtei1DcmVkZW50aWFsPUFLSUFWQ09EWUxTQTUzUFFLNFpBJTJGMjAyNjEyMDUlMkZ1cy1lYXN0LTElMkZzMyUyRmF3czRfcmVxdWVzdCZYLUFtei1EYXRlPTIwMjYxMjA1VDA2MDIyM1omWC1BbXotRXhwaXJlcz0zMDAmWC1BbXotU2lnbmF0dXJlPTNkZGQwMTM0NThjNzZiZDUyZjYyMzk0YTg5ZWIxODhmNTAxYzc1MmFiOTM0NTE1OGQxZDdiMTU3NTFhOGNjODkmWC1BbXotU2lnbmVkSGVhZGVycz1ob3N0JnJlc3BvbnNlLWNvbnRlbnQtdHlwZT1pbWFnZSUyRmdpZiJ9.2ztPHHnV8qdtYxcrDQSFJ93Pi5VSCfPAX7GSlp9IZi0" height="56" align="absmiddle" alt="Animación de perfil" />  Información de Contacto Directo</h1>
 
 **Correo Personal:** `joseivansalazarmacias@gmail.com`  
 **Correo Institucional (ESPOL):** `josesala@espol.edu.ec`  
