@@ -25,8 +25,7 @@ Actualmente busco oportunidades de **pasantía o posición junior** en **desarro
 </p>
 
 ---
-## 🛠️ Habilidades y Herramientas
-
+<h1><img src="https://user-images.githubusercontent.com/74038190/226127923-0e8b7792-7b3c-462b-951b-63c96ba1a5af.gif" height="86" align="absmiddle" alt="Animación de perfil" /> Habilidades y Herramientas</h1>
 <table>
   <tr>
     <td width="50%" valign="top">
@@ -132,8 +131,7 @@ Actualmente busco oportunidades de **pasantía o posición junior** en **desarro
 </table>
 
 ---
-## 🚀 Proyectos Destacados
-
+<h1>      <img src="https://user-images.githubusercontent.com/74038190/226127923-0e8b7792-7b3c-462b-951b-63c96ba1a5af.gif" height="86" align="absmiddle" alt="Animación de perfil" /> Proyectos Destacados</h1>
 <table>
   <tr>
     <td width="50%" valign="top">
