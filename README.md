@@ -25,7 +25,7 @@ Actualmente busco oportunidades de **pasantía o posición junior** en **desarro
 </p>
 
 ---
-<h1><img src="https://user-images.githubusercontent.com/74038190/226127923-0e8b7792-7b3c-462b-951b-63c96ba1a5af.gif" height="86" align="absmiddle" alt="Animación de perfil" /> Habilidades y Herramientas</h1>
+<h1><img src="https://user-images.githubusercontent.com/74038190/212284087-bbe7e430-757e-4901-90bf-4cd2ce3e1852.gif" height="86" align="absmiddle" alt="Animación de perfil" /> Habilidades y Herramientas</h1>
 <table>
   <tr>
     <td width="50%" valign="top">
