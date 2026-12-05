@@ -29,7 +29,7 @@ Actualmente busco oportunidades de **pasantía o posición junior** en **desarro
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3>💻 Lenguajes de Programación</h3>
+      <h3> Lenguajes de Programación</h3>
       <a href="https://www.python.org/downloads/" target="_blank">
         <img src="https://skillicons.dev/icons?i=py" width="44" height="44" alt="Python" title="Python — Nivel: Avanzado" />
       </a>
@@ -56,7 +56,7 @@ Actualmente busco oportunidades de **pasantía o posición junior** en **desarro
       </a>
     </td>
     <td width="50%" valign="top">
-      <h3>⚙️ Frameworks y Desarrollo</h3>
+      <h3> Frameworks y Desarrollo</h3>
       <a href="https://dotnet.microsoft.com/es-es/download/dotnet/8.0" target="_blank">
         <img src="https://skillicons.dev/icons?i=dotnet" width="44" height="44" alt=".NET 8" title=".NET 8 — Nivel: Intermedio" />
       </a>
@@ -76,7 +76,7 @@ Actualmente busco oportunidades de **pasantía o posición junior** en **desarro
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3>🗄️ Bases de Datos y DevOps</h3>
+      <h3> Bases de Datos y DevOps</h3>
       <a href="https://www.postgresql.org/download/" target="_blank">
         <img src="https://skillicons.dev/icons?i=postgres" width="44" height="44" alt="PostgreSQL" title="PostgreSQL — Nivel: Intermedio" />
       </a>
@@ -100,7 +100,7 @@ Actualmente busco oportunidades de **pasantía o posición junior** en **desarro
       </a>
     </td>
     <td width="50%" valign="top">
-      <h3>📊 Datos, Diseño y Ofimática</h3>
+      <h3> Datos, Diseño y Ofimática</h3>
       <a href="https://powerbi.microsoft.com/" target="_blank">
         <img src="https://img.icons8.com/color/48/power-bi.png" width="44" height="44" alt="Power BI" title="Power BI — Nivel: Intermedio" />
       </a>
@@ -120,11 +120,11 @@ Actualmente busco oportunidades de **pasantía o posición junior** en **desarro
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3>🧠 Arquitectura, Redes e IA</h3>
+      <h3> Arquitectura, Redes e IA</h3>
       Principios SOLID · Integración de APIs REST · SQL y NoSQL · Redes de Datos · Automatización e Integración con Agentes de IA
     </td>
     <td width="50%" valign="top">
-      <h3>🤝 Metodologías y Habilidades Blandas</h3>
+      <h3> Metodologías y Habilidades Blandas</h3>
       Scrum / Metodologías Ágiles · Liderazgo · Gestión de Proyectos · Resolución de Problemas · Trabajo en Equipo · Comunicación Efectiva
     </td>
   </tr>
