@@ -72,6 +72,12 @@ Actualmente busco oportunidades de **pasantía o posición junior** en **desarro
       <a href="https://developer.android.com/studio" target="_blank">
         <img src="https://skillicons.dev/icons?i=androidstudio" width="44" height="44" alt="Android" title="Desarrollo Android — Nivel: Intermedio" />
       </a>
+      <a href="https://desktop.github.com/" target="_blank">
+        <img src="https://img.icons8.com/color/48/github.png" width="44" height="44" alt="GitHub Desktop" title="GitHub Desktop — Nivel: Avanzado" />
+      </a>
+      <a href="https://visualstudio.microsoft.com/" target="_blank">
+        <img src="https://skillicons.dev/icons?i=visualstudio" width="44" height="44" alt="Visual Studio" title="Visual Studio — Nivel: Intermedio" />
+      </a>
     </td>
   </tr>
   <tr>
