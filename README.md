@@ -29,7 +29,7 @@ Actualmente busco oportunidades de **pasantía o posición junior** en **desarro
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3> Lenguajes de Programación</h3>
+      <h3> Lenguajes:</h3>
       <a href="https://www.python.org/downloads/" target="_blank">
         <img src="https://skillicons.dev/icons?i=py" width="44" height="44" alt="Python" title="Python — Nivel: Avanzado" />
       </a>
