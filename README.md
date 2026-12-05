@@ -30,7 +30,7 @@ Actualmente busco oportunidades de **pasantía o posición junior** en **desarro
 </p>
 
 ---
-<h1><img src="https://user-images.githubusercontent.com/74038190/212284087-bbe7e430-757e-4901-90bf-4cd2ce3e1852.gif" height="86" align="absmiddle" alt="Animación de perfil" /> Habilidades y Herramientas</h1>
+<h1><img src="https://user-images.githubusercontent.com/74038190/212284087-bbe7e430-757e-4901-90bf-4cd2ce3e1852.gif" height="67" align="absmiddle" alt="Animación de perfil" /> Habilidades y Herramientas</h1>
 <table>
   <tr>
     <td width="50%" valign="top">
@@ -189,8 +189,7 @@ Actualmente busco oportunidades de **pasantía o posición junior** en **desarro
 </table>
 
 ---
-
-## 🎓 Educación, Certificaciones e Idiomas
+<h1>      <img src="https://user-images.githubusercontent.com/74038190/216655840-d7262fea-0313-4161-9c45-f69077ea6a2f.gif" height="86" align="absmiddle" alt="Animación de perfil" /> Educación, Certificaciones e Idiomas</h1>
 
 - **Educación:**
   - Ingeniería en Ciencias de la Computación — **ESPOL** (01/2024 – Actualidad)
@@ -206,9 +205,7 @@ Actualmente busco oportunidades de **pasantía o posición junior** en **desarro
 - ---
 
 ---
-
-## 📞 Información de Contacto Directo
-
+<h1>      <img src="https://private-user-images.githubusercontent.com/74038190/240815616-7b282ec6-fcc3-4600-90a7-2c3140549f58.gif?jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3OTY0NTA4NDMsIm5iZiI6MTc5NjQ1MDU0MywicGF0aCI6Ii83NDAzODE5MC8yNDA4MTU2MTYtN2IyODJlYzYtZmNjMy00NjAwLTkwYTctMmMzMTQwNTQ5ZjU4LmdpZj9YLUFtei1BbGdvcml0aG09QVdTNC1ITUFDLVNIQTI1NiZYLUFtei1DcmVkZW50aWFsPUFLSUFWQ09EWUxTQTUzUFFLNFpBJTJGMjAyNjEyMDUlMkZ1cy1lYXN0LTElMkZzMyUyRmF3czRfcmVxdWVzdCZYLUFtei1EYXRlPTIwMjYxMjA1VDA2MDIyM1omWC1BbXotRXhwaXJlcz0zMDAmWC1BbXotU2lnbmF0dXJlPTdkYWMxOTc3OTNmODg5NjBiOTEyNzEyYTdjNWQ2NmIwYzQ0ZGU1NzRmOWE3ZDI2NTkxYmQ5NDJmYTQwZjUzMTUmWC1BbXotU2lnbmVkSGVhZGVycz1ob3N0JnJlc3BvbnNlLWNvbnRlbnQtdHlwZT1pbWFnZSUyRmdpZiJ9.zxPcTmkhydWRL4tQdblFeqU27Xx20Uq9ivP06YvCy8A" height="86" align="absmiddle" alt="Animación de perfil" /> Información de Contacto Directo</h1>
 **Correo Personal:** `joseivansalazarmacias@gmail.com`  
 **Correo Institucional (ESPOL):** `josesala@espol.edu.ec`  
 **Teléfono / WhatsApp:** `+593 99 111 9689`  
