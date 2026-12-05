@@ -197,7 +197,6 @@ Actualmente busco oportunidades de **pasantía o posición junior** en **desarro
   - Licencia de Conducir Tipo B — República del Ecuador (07/2024 – 08/2029)
 - **Idiomas:** Español (Nativo) · Inglés (Avanzado C1/C2) · Francés (Básico A1/A2) · Portugués (Básico A1/A2)
 
-- ---
 ---
 
 ## 📞 Información de Contacto Directo
